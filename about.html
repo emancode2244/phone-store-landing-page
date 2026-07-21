@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/icon.png" type="image/png">
+
+    <title>اعرف أكتر - تليفونك</title>
+</head>
+
+<body>
+
+    <!-- 🔹 Navbar -->
+    <nav>
+        <div class="logo">
+            <i class="fa-sharp fa-solid fa-mobile-button"></i>
+            <h4>تليفونك</h4>
+        </div>
+
+        <ul class="nav-items">
+            <li class="item">
+                <a href="index.html" class="nav-link">الصفحة الرئيسية</a>
+            </li>
+            <li class="item">
+                <a href="index.html#features" class="nav-link">ميزاتنا</a>
+            </li>
+            <li class="item">
+                <a href="phones.html" class="nav-link">الهواتف</a>
+            </li>
+            <li class="item">
+                <a href="cart.html" class="nav-link">
+                    🛒 السلة (<span id="cart-count">0</span>)
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- 🔥 About Section -->
+    <section class="about">
+
+        <div class="about-box">
+
+            <h1>📱 تليفونك</h1>
+
+            <p class="about-desc">
+                منصتك الذكية لشراء أحدث الهواتف بأفضل الأسعار وبأبسط تجربة ممكنة.
+                بنساعدك تختار الموبايل المناسب ليك بسرعة وسهولة.
+            </p>
+
+            <!-- ⭐ Features -->
+            <div class="about-features">
+
+                <div class="about-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h4>أحدث الموديلات</h4>
+                    <p>نوفر لك أحدث الهواتف من كل الماركات</p>
+                </div>
+
+                <div class="about-card">
+                    <i class="fas fa-search"></i>
+                    <h4>بحث سريع</h4>
+                    <p>دور على أي موبايل في ثواني</p>
+                </div>
+
+                <div class="about-card">
+                    <i class="fas fa-star"></i>
+                    <h4>تقييم المستخدمين</h4>
+                    <p>شوف تقييمات غيرك قبل ما تشتري</p>
+                </div>
+
+                <div class="about-card">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h4>سلة سهلة</h4>
+                    <p>اضف المنتجات بسهولة وراجعها في أي وقت</p>
+                </div>
+
+            </div>
+
+            <!-- 🎯 Goal -->
+            <div class="about-goal">
+                <h3>🎯 هدفنا</h3>
+                <p>
+                    نخلّي تجربة التسوق الإلكتروني سهلة وسريعة وممتعة
+                    لأي شخص عايز يشتري موبايل بدون تعقيد.
+                </p>
+            </div>
+
+            <!--  Buttons -->
+            <div class="about-buttons">
+                <a href="phones.html" class="btn">ابدأ التسوق الآن 🛒</a>
+                <a href="index.html" class="btn back-btn">⬅ الرجوع للرئيسية</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--  Footer -->
+    <footer>
+        <div class="footer-section">
+            <p>جميع الحقوق محفوظة لشركة تليفونك</p>
+            <div class="socials">
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 🛒 JS (عشان عداد السلة) -->
+    <script>
+        function updateCartCount() {
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+            let counter = document.getElementById("cart-count");
+            if (counter) {
+                counter.innerText = cart.length;
+            }
+        }
+        updateCartCount();
+    </script>
+
+</body>
+</html>

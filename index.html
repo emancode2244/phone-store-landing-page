@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/icon.png" type="image/png">
+    
+    <title>تليفونك</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <i class="fa-sharp fa-solid fa-mobile-button"></i>
+            <h4>تليفونك</h4>
+        </div>
+        <ul class="nav-items">
+            <li class="item">
+                <a href="#" class="nav-link">الصفحة الرئيسية</a>
+            </li>
+            <li class="item">
+                <a href="#features" class="nav-link">ميزاتنا</a>
+            </li>
+            <li class="item">
+                <a href="phones.html" class="nav-link"> الهواتف</a>
+            </li>
+
+           <li class="item">
+                <a href="cart.html" class="nav-link">
+                   🛒 السلة (<span id="cart-count">0</span>)
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-section">
+            <div class="content">
+                <h4>تسوق بامان , تسوق بسرعه</h4>
+                <h1>اكتشف احدث الهواتف بافضل الاسعار لتقدر توفر علي حالك وتكسب راحت بالك</h1>
+                <p>تليفونك هو اكبر متجر لشراء كل ما متعلق بالهواتف 
+                    <span>جوده وسرعه وامان</span> اثناء تسوقك</p>
+                    <button class="btn">
+                        <a href="about.html">اعرف اكتر</a>
+                    </button>
+            </div>
+            <div class="hero-img">
+                <img src="img/smartphone.png" alt="">
+            </div>
+
+        </div>
+    </section>
+    <section class="features" id="features">
+        <div class="feature-section">
+            <h4>لماذا نحن افضل خيار؟</h4>
+       
+        <div class="qualities">
+            <div class="quality">
+                <i class="fas fa-shipping-fast"></i>
+                <h4>سرعة التوصيل</h4>
+                <p>طلبك حيوصلك خلال 2-5 ايام</p>
+            </div>
+
+             <div class="quality">
+                <i class="fas fa-user-shield"></i>
+                <h4>حماية وامان</h4>
+                <p>حمايةاثناء الدفع الالكتروني</p>
+            </div>
+
+             <div class="quality">
+                <i class="fas fa-sort-amount-up-alt"></i>
+                <h4>تشكيله واسعه</h4>
+                <p>احدث الهواتف متوفره لدينا</p>
+            </div>
+
+             <div class="quality">
+                <i class="fa-solid fa-phone"></i>
+                <h4>دعم فني</h4>
+                <p>دعم فني علي مدار الساعه لحل مشاكلك</p>
+            </div>
+           </div>
+        </div>
+    </section>
+
+    <section class="news-phones" id="phones">
+        <div class="phones-section">
+            <h4>الهواتف المضافه حديثا.</h4>
+        </div>
+        <div class="search-box">
+            <input type="text" id="search" placeholder="ابحث عن هاتف..." onkeyup="searchPhones()">
+        </div>
+        <div class="phones">
+            <div class="phone"  data-id="1">
+                <img src="img/one-plus.jpg" alt="sumsung 14A">
+                <h4>sumsung 14A </h4>
+                  <button class="add-to-cart"
+                          data-name="Samsung 14A"
+                          data-price="20000"
+                          data-img="img/one-plus.jpg">
+                                         اضف للسلة
+                 </button>
+                 <div class="rating">
+    <span class="star" data-value="1">★</span>
+    <span class="star" data-value="2">★</span>
+    <span class="star" data-value="3">★</span>
+    <span class="star" data-value="4">★</span>
+    <span class="star" data-value="5">★</span>
+</div>
+                
+            </div>
+            
+              <div class="phone"  data-id="2">
+                <img src="img/Xiaomi--Poco-X3.jpg" alt="Xiaomi--Poco-X3">
+                <h4>Xiaomi-Poco-X3</h4>
+                 <button class="add-to-cart"
+                          data-name="Xiaomi--Poco-X3"
+                          data-price="10000"
+                          data-img="img/Xiaomi--Poco-X3.jpg">
+                                         اضف للسلة
+                 </button>
+                 <div class="rating">
+    <span class="star" data-value="1">★</span>
+    <span class="star" data-value="2">★</span>
+    <span class="star" data-value="3">★</span>
+    <span class="star" data-value="4">★</span>
+    <span class="star" data-value="5">★</span>
+</div>
+            </div>
+              <div class="phone"  data-id="3">
+                <img src="img/Xiaomi--Redmi-Note-9S.jpg" alt="Xiaomi--Redmi-Note-9S">
+                <h4>Xiaomi--Redmi-Note-9S</h4>
+                  <button class="add-to-cart"
+                          data-name="Xiaomi--Redmi"
+                          data-price="11000"
+                          data-img="img/Xiaomi--Redmi-Note-9S.jpg">
+                                         اضف للسلة
+                 </button>
+                 <div class="rating">
+    <span class="star" data-value="1">★</span>
+    <span class="star" data-value="2">★</span>
+    <span class="star" data-value="3">★</span>
+    <span class="star" data-value="4">★</span>
+    <span class="star" data-value="5">★</span>
+</div>
+            </div>
+                        
+             <div class="phone"  data-id="4">
+                <img src="img/Apple-iPhone-13-Pro-Max.jpg" alt="iphone 13pro max">
+                <h4>iphone 13pro max</h4>
+                  <button class="add-to-cart"
+                          data-name="Apple-iPhone-13-Pro-Max"
+                          data-price="11000"
+                          data-img="img/Apple-iPhone-13-Pro-Max.jpg">
+                                         اضف للسلة
+                 </button>
+                 <div class="rating">
+    <span class="star" data-value="1">★</span>
+    <span class="star" data-value="2">★</span>
+    <span class="star" data-value="3">★</span>
+    <span class="star" data-value="4">★</span>
+    <span class="star" data-value="5">★</span>
+</div>
+            </div>
+
+             <div class="phone"  data-id="5">
+                <img src="img/Samsung-Galaxy-A1.jpg" alt="Samsung-Galaxy-A1">
+                <h4>Samsung-Galaxy-A1</h4>
+                 <button class="add-to-cart"
+                          data-name="Samsung-Galaxy-A1"
+                          data-price="18000"
+                          data-img="img/Samsung-Galaxy-A1.jpg">
+                                         اضف للسلة
+                 </button>
+                 <div class="rating">
+    <span class="star" data-value="1">★</span>
+    <span class="star" data-value="2">★</span>
+    <span class="star" data-value="3">★</span>
+    <span class="star" data-value="4">★</span>
+    <span class="star" data-value="5">★</span>
+</div>
+            </div>
+
+             <div class="phone"  data-id="6">
+                <img src="img/BLU-R1-HD.jpg" alt="BLU-R1-HD">
+                <h4>BLU-R1-HD </h4>
+                   <button class="add-to-cart"
+                          data-name="BLU-R1-HD"
+                          data-price="18000"
+                          data-img="img/BLU-R1-HD.jpg">
+                                         اضف للسلة
+                 </button>
+                 <div class="rating">
+    <span class="star" data-value="1">★</span>
+    <span class="star" data-value="2">★</span>
+    <span class="star" data-value="3">★</span>
+    <span class="star" data-value="4">★</span>
+    <span class="star" data-value="5">★</span>
+</div>
+            </div>
+        </div>
+        <div class="phones-button">
+         <button class="btn">
+                <a href="phones.html">تصفح جميع الهواتف</a>
+            </button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-section">
+            <p>جميع الحقوق محفوظه لشركة تليفونك</p>
+            <div class="socials">
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+
+</body>
+</html>

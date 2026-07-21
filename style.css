@@ -1,0 +1,856 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f8f7fcda;
+    font-family: 'Tajawal', sans-serif;
+    padding-top: 70px;
+
+}
+
+.btn{
+    width: 10rem;
+    border-radius: 5px;
+    margin-top: 3rem;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    padding: 10px;
+    background-color: #6f0eafde;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn a{
+    color: white !important;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.btn:hover{
+    transform: scale(1.06);
+    cursor: pointer;
+    background-color: #9169ab;
+}
+
+
+nav{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.4rem 5rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+nav .logo{
+    display: flex;
+    font-size: 2rem;
+    align-items: center;
+}
+nav .logo i{
+    color: #6e0eaf;
+    padding-left: 0.75rem;
+}
+nav .logo h4{
+    font-family: 'Lalezar', cursive;
+}
+
+nav .nav-items{
+    display: flex;
+    list-style: none;
+}
+nav .nav-items .item{
+    padding: 0 1rem;
+}
+nav .item .nav-link{
+    text-decoration: none;
+    color: #4e547e87;
+    font-size: 1.4rem;
+}
+nav .item .nav-link:hover{
+    color: #6e0eaf;
+    cursor: pointer;
+}
+/*hero*/
+
+.hero{
+    background-color: #f8f7fcda;
+}
+.hero-section{
+    max-width: 1366px;
+    height: 90vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0 5rem;
+}
+.hero-section .content{
+    display: flex;
+    flex-direction: column;
+}
+.hero-section h4{
+    color: #6e0eaf;
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+}
+.hero-section .content h1{
+    font-size: 2.6rem;
+    margin-bottom: 1rem;
+}
+.hero-section p{
+    color: #292929;
+    font-size: 1.4rem;
+}
+
+.hero-section p span{
+    color: #6e0eaf;
+}
+.hero-img img{
+    /*width: 400px;*/
+    max-width: 100%;
+    height: auto;
+}
+
+/*features*/
+.features{
+    height: 15rem;
+    margin-top: 6rem;
+}
+.feature-section h4{
+    font-size: 1.6rem;
+}
+.qualities{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.quality{
+    color: #000;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    padding-top: 5px;
+    width: 260px;
+    background-color: white;
+}
+.quality i{
+    color: #6e0eaf;
+    font-size: 25px;
+    display: block;
+    flex-direction: column;
+}
+
+.quality h4{
+    color: #6e0eaf;
+    line-height: 40px;
+    font-size: 1.2rem;
+}
+.quality p{
+    font-size: 1rem;
+}
+.quality:hover{
+    transform: scale(1.06);
+    cursor: pointer;
+    border: 2px solid #6e0eaf;
+}
+
+.feature-section > h4{
+    color: #6e0eaf;
+    padding-right: 100px;
+    padding-bottom: 30px;
+}
+
+/*phones-section*/
+
+.news-phones{
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: #fff;
+    position: relative;
+    z-index: 1;
+}
+ .phones-section{
+    max-width: 1366px;
+    margin: 0 auto;
+    padding: 0 5rem;
+    display: flex;
+    flex-direction: column;
+}
+.phones-section h4{
+    color: #6e0eaf;
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+}
+
+.search-box{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search-box input{
+    width: 60%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box input:focus{
+    border-color: #6e0eaf;
+}
+
+.phones {
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr);
+    gap: 20px;
+    
+}
+.phones .phone{
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     transition: 0.3s;
+}
+.phone img{
+    margin-bottom: 1rem;
+}
+.phone img:hover{
+    /*transform: scale(1.06);*/
+    transform: translateY(-5px);
+
+}
+.phone h4{
+    font-size: 18px;
+}
+.phones-button{
+    margin-top: 30px;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+.phones-button .btn{
+    width: 20rem;
+}
+
+.phone {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+    border: 2px solid transparent; /* مهم */
+}
+.phone:hover {
+    border: 2px solid #6e0eaf;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.price {
+    color: #6e0eaf;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.add-to-cart {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border: none;
+    background-color: #6e0eaf;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #9169ab;
+}
+/*footer*/
+footer{
+    background-color:#f8f7fcda;
+    height: 15vh;
+    padding: 2rem 0;
+    border-top: 1px solid #e5e5e5;
+}
+.footer-section p{
+    text-align: center;
+    font-size: 13px;
+    color: #292929cc;
+}
+.socials {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    gap: 25px;
+}
+.socials i{
+    font-size: 20px;
+    color: #292929d8;
+}
+.socials i:hover{
+    transform: scale(1.07);
+    color: #6e0eaf;
+    cursor: pointer;
+    
+}
+
+#features{
+    scroll-margin-top: 120px;
+}
+
+#phones{
+    scroll-margin-top: 120px;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+
+.delete-btn{
+    padding: 8px 12px;
+    border: none;
+    background-color: #ff4d4d;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.delete-btn:hover{
+    background-color: #e60000;
+    transform: scale(1.05);
+}
+/* ========================= CART========================= */
+
+.cart-item{
+    width: 60%;
+    margin: 10px auto;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cart-page{
+    padding-top: 110px;
+}
+.carts{
+    color: #1171d7;
+}
+.total-box{
+    width: 250px;
+    margin: 20px auto;
+    padding: 15px;
+    background: linear-gradient(135deg, #6e0eaf, #4b6cb7);
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.total-box:hover{
+    transform: scale(1.05);
+}
+/*phones page*/
+.phones-page{
+    padding-top: 100px; 
+}
+.phones-page h2{
+    margin-bottom: 30px;
+}
+.phones-page .phone{
+    max-width: 220px;
+}
+
+.phones-page .phone img{
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+}
+.phones-page .phones{
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.checkout-container{
+    width: 50%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.checkout-class{
+    padding-top: 100px;
+}
+.checkout-container{
+    margin-top: 30px;
+}
+.checkout-container input,
+.checkout-container select{
+     width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;   
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+
+.pay-btn{
+    margin-top: 15px;
+    padding: 12px;
+    width: 60%;
+    border: none;
+    background-color: #6e0eaf;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+#pay-btn{
+    margin-bottom: 30px;
+}
+.pay-btn-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: -30px;
+}
+.pay-btn:hover{
+    background-color: #9169ab;
+}
+
+.star {
+    font-size: 22px;
+    cursor: pointer;
+    color: #ccc;
+    transition: 0.2s;
+}
+.star.active {
+    color: gold;
+}
+
+/* ========================= ABOUT ========================= */
+
+.about {
+    padding: 60px 20px;
+}
+.about h1{
+    color: #0d447e;
+}
+.about-box {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-desc {
+    margin: 15px 0 40px;
+    color: #555;
+}
+
+/* الكروت */
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.about-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+}
+
+.about-card i {
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: #007bff;
+}
+
+/* الهدف */
+.about-goal {
+    margin-bottom: 30px;
+}
+
+/* الأزرار */
+.about-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+/* زرار الرجوع */
+.back-btn {
+    background: transparent;
+    color: #333;
+    border: 2px solid #333;
+}
+
+.back-btn:hover {
+    background: #333;
+    color: #fff;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.details-page{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f8f7fcda;
+}
+
+.details-card{
+    width: 350px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    direction: rtl;
+}
+
+.details-card img{
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.details-card h1{
+    margin: 10px 0;
+}
+
+.details-card .price{
+    color: #6e0eaf;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.details-card .desc{
+    color: #555;
+    line-height: 1.6;
+    margin: 10px 0 20px;
+}
+
+.details-card .add-to-cart{
+    padding: 10px 15px;
+    border: none;
+    background: #6e0eaf;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.details-card .add-to-cart:hover{
+    background: #9169ab;
+}
+.back-btn{
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 992px){
+
+    /* NAVBAR */
+    nav{
+        padding: 1rem 2rem;
+    }
+
+    .nav-items{
+        gap: 10px;
+    }
+
+    .nav .item .nav-link{
+        font-size: 1rem;
+    }
+
+    /* HERO */
+    .hero-section{
+        flex-direction: column-reverse;
+        text-align: center;
+        height: auto;
+        padding: 3rem 2rem;
+    }
+
+    .hero-section .content{
+        align-items: center;
+    }
+
+    .hero-section .content h1{
+        font-size: 2rem;
+        line-height: 1.5;
+    }
+
+    .hero-section p{
+        font-size: 1.1rem;
+    }
+
+    .hero-img img{
+        width: 320px;
+        margin-bottom: 2rem;
+    }
+
+    /* FEATURES */
+    .features{
+        height: auto;
+        padding: 3rem 1rem;
+    }
+
+    .qualities{
+        flex-wrap: wrap;
+    }
+
+    .quality{
+        width: 45%;
+    }
+
+    .feature-section > h4{
+        padding-right: 0;
+        text-align: center;
+    }
+
+    /* PHONES */
+    .phones{
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+    }
+
+    /* ABOUT */
+    .about-box{
+        padding: 20px;
+    }
+
+    .about-features{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    /* CART */
+    .cart-item{
+        width: 90%;
+    }
+
+    .checkout-container{
+        width: 90%;
+    }
+}
+
+
+/* ========================= Mobile========================= */
+
+@media (max-width: 600px){
+
+    body{
+        overflow-x: hidden;
+    }
+
+    /* NAVBAR */
+    nav{
+        flex-direction: column;
+        gap: 15px;
+        padding: 1rem;
+    }
+
+    .nav-items{
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+    }
+
+    .nav .item{
+        padding: 5px;
+    }
+
+    .nav .item .nav-link{
+        font-size: 0.95rem;
+    }
+
+    /* HERO */
+    .hero-section{
+        padding: 2rem 1rem;
+    }
+
+    .hero-section .content h1{
+        font-size: 1.5rem;
+    }
+
+    .hero-section h4{
+        font-size: 1.2rem;
+    }
+
+    .hero-section p{
+        font-size: 1rem;
+    }
+
+    .hero-img img{
+        width: 240px;
+    }
+
+    /* BUTTONS */
+    .btn{
+        width: 100%;
+        max-width: 250px;
+        font-size: 16px;
+    }
+
+    /* FEATURES */
+    .quality{
+        width: 100%;
+    }
+
+    /* PHONES */
+    .phones{
+        grid-template-columns: 1fr;
+    }
+
+    .phone{
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .phone img{
+        width: 140px;
+    }
+
+    .search-box input{
+        width: 95%;
+    }
+
+    /* ABOUT */
+    .about-features{
+        grid-template-columns: 1fr;
+    }
+
+    .about-buttons{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* FOOTER */
+    .footer-section{
+        padding: 10px;
+    }
+
+    .socials{
+        gap: 15px;
+    }
+
+    /* CART */
+    .cart-item{
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .checkout-container{
+        width: 95%;
+        padding: 15px;
+    }
+
+    .pay-btn{
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px){
+
+    nav{
+        padding: 0.6rem 1rem;
+    }
+
+    nav .logo{
+        font-size: 1.2rem;
+    }
+
+    nav .logo i{
+        font-size: 1.2rem;
+    }
+
+    nav .item .nav-link{
+        font-size: 0.9rem;
+    }
+
+    body{
+        padding-top: 60px;
+    }
+}
+
+@media (max-width: 600px){
+
+    nav{
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo{
+        margin-right: 0;
+    }
+
+    .nav-items{
+        justify-content: center;
+    }
+}
+
+
+
+
+
+
+
